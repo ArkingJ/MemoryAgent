@@ -1,0 +1,20 @@
+# Secrets (NEVER upload these!)
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Database files (contains memory data, but no secrets - optional to ignore)
+memory.db
+*.db
+
+# IDE
+.vscode/
+.idea/
