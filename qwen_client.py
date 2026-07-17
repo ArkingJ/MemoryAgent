@@ -9,6 +9,8 @@ import json
 from openai import OpenAI
 
 DASHSCOPE_API_KEY = os.getenv("DASHSCOPE_API_KEY")
+# dashscope-intl.aliyuncs.com is Alibaba Cloud's Model Studio / DashScope
+# endpoint — this is the Alibaba Cloud infrastructure Qwen Cloud runs on.
 BASE_URL = os.getenv("QWEN_BASE_URL", "https://dashscope-intl.aliyuncs.com/compatible-mode/v1")
 CHAT_MODEL = os.getenv("QWEN_CHAT_MODEL", "qwen3.7-plus")
 EMBED_MODEL = os.getenv("QWEN_EMBED_MODEL", "text-embedding-v3")
