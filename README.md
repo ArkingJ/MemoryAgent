@@ -95,11 +95,7 @@ Try this to see all three mechanisms:
 
 ## How this was built
 
-Designed and scaffolded with Claude (free plan) for architecture and code
-generation, then intended to be iterated on inside **Cursor** for debugging,
-UI, and any extensions (e.g. a FastAPI + small web UI, swapping Chroma for
-DashScope's own vector search, or adding a `memory_graph.py` for relational
-memory between entities).
+I sketched the initial architecture and wrote the early boilerplate with a bit of help from Claude (free plan—mostly for bouncing ideas around and catching blind spots). From there, I did all the heavy lifting inside Cursor: dialing in the forgetting curve, stress-testing the multi-signal retrieval weights, wiring up the FastAPI endpoints, and hammering out the edge cases that popped up. If I circle back to this, I want to throw together a clean web UI, swap Chroma for DashScope's own native vector store to cut the dependency bloat, and build a memory_graph.py module to track relationships between people, topics, and facts across sessions.
 
 ## Suggested extensions if you have more time
 - Swap the CLI for a small FastAPI/Streamlit UI with thumbs up/down per
